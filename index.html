@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScanMonkey — Document Scanner</title>
+  <meta name="description" content="ScanMonkey scans papers automatically and saves clean, watermark-free PDFs. Free, offline and private." />
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>(function(){try{var t=localStorage.getItem('scanmonkey-theme')||localStorage.getItem('cardolero-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="ScanMonkey logo" class="brand-logo brand-logo-light" />
+        <img src="images/logo-white.svg" alt="" aria-hidden="true" class="brand-logo brand-logo-dark" />
+        <span>ScanMonkey</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#privacy">Privacy</a>
+        <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=bg.scanmonkey.app" target="_blank" rel="noopener">Get the app</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark theme" title="Switch theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <img src="images/logo.svg" alt="" class="hero-logo" />
+      <span class="eyebrow">Document Scanner</span>
+      <h1>Turn paper into a clean PDF in seconds.</h1>
+      <p class="lead">No shutter button. No sign-up. No watermark. No ads. Point your camera at a document and ScanMonkey captures, crops and straightens it automatically — right on your phone.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=bg.scanmonkey.app" target="_blank" rel="noopener">Get it on Google Play</a>
+        <a class="btn btn-outline" href="#privacy">Why it's private</a>
+      </div>
+      <div class="hero-badges"><span>100% offline</span><span>Free</span><span>No account</span><span>No watermark</span></div>
+    </section>
+
+    <section class="section container" id="features">
+      <div class="section-head"><span class="eyebrow">Features</span><h2>Just scan. We take it from here.</h2></div>
+      <div class="grid">
+        <article class="card"><h3>Automatic capture</h3><p>ScanMonkey detects the page outline and captures it when it is sharp and steady. There is no shutter to press.</p></article>
+        <article class="card"><h3>Clean, straightened pages</h3><p>Automatic detection, cropping and straightening — with drag-to-adjust corners if you want fine control.</p></article>
+        <article class="card"><h3>Natural or Enhanced</h3><p>Preserve the camera's original tones and coloured ink, or gently improve text contrast when you want it.</p></article>
+        <article class="card"><h3>One multi-page PDF</h3><p>Scan as many pages as you need, reorder them, retake or rotate any page, then save everything as one PDF.</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="privacy">
+      <div class="privacy-band">
+        <span class="eyebrow">Privacy by design</span>
+        <h2>Your scans never leave your phone.</h2>
+        <p>Scanning and PDF creation happen entirely on your device. The app has no internet permission, no account, no ads and no tracking. Drafts stay in private app storage; exported PDFs stay where you choose to save them.</p>
+        <p><a class="btn btn-primary" href="privacy-policy.html">Read the Privacy Policy</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><img src="images/logo-white.svg" alt="" class="footer-logo" /><span>ScanMonkey</span></div>
+      <nav class="footer-nav" aria-label="Footer"><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="privacy-policy.html">Privacy Policy</a></nav>
+      <p class="footer-note">© <span id="year">2026</span> ScanMonkey. 100% offline. No data collected, ever.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
